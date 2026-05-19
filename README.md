@@ -1,6 +1,6 @@
 # Hub24 STO Training - Demo Application
 
-A deliberately vulnerable Python Flask application for Harness STO hands-on training.
+A deliberately vulnerable Python Flask application for Harness STO hands-on training. this is demo
 
 **WARNING: This application contains intentional security vulnerabilities. Do NOT deploy to production.**
 
